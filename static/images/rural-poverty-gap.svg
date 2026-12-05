@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 436" width="560" height="436" role="img" aria-labelledby="t d">
+<title id="t">Rural and urban poverty rates in five East African countries</title>
+<desc id="d">Kenya 2015/16: rural 40.1%, urban 29.4%; Rwanda 2023/24: rural 31.6%, urban 16.7%; Tanzania 2017/18: rural 31.3%, urban 15.8%; Ethiopia 2015/16: rural 25.6%, urban 14.8%; Uganda 2019/20: rural 23.4%, urban 11.7%</desc>
+<style>
+  :root { --ink:#171714; --muted:#6b6a62; --line:#dbdad2; --rust:#a84420; --green:#3f6b2e; --indigo:#4a4fd1; --ochre:#9a6b00; --gray:#8a897f; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#ecebe4; --muted:#8f8e84; --line:#2d2d29; --rust:#e0764f; --green:#8fc06b; --indigo:#9ca2ff; --ochre:#d9b24c; --gray:#9c9b90; }
+  }
+  text { font-family: "DM Mono", ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; fill: var(--muted); }
+  .title { font-family: Newsreader, Georgia, serif; font-size: 22px; letter-spacing: -.02em; fill: var(--ink); }
+  .name { font-family: Newsreader, Georgia, serif; font-size: 18px; fill: var(--ink); }
+  .val { fill: var(--ink); }
+  .end { text-anchor: end; }
+  .mid { text-anchor: middle; }
+  .grid { stroke: var(--line); stroke-width: 1; }
+  .axis { stroke: var(--ink); stroke-width: 1; }
+</style>
+<text class="title" x="0" y="26">Rural poverty is higher than urban poverty everywhere</text><text x="0" y="50">Share of people below each country’s national poverty line</text><rect x="112" y="64" width="12" height="12" fill="var(--rust)"/><text x="130" y="75">Rural</text><rect x="196" y="64" width="12" height="12" fill="var(--gray)"/><text x="214" y="75">Urban</text><line class="grid" x1="112" x2="112" y1="86" y2="416"/><text class="mid" x="112" y="433">0%</text><line class="grid" x1="190" x2="190" y1="86" y2="416"/><text class="mid" x="190" y="433">10%</text><line class="grid" x1="268" x2="268" y1="86" y2="416"/><text class="mid" x="268" y="433">20%</text><line class="grid" x1="346" x2="346" y1="86" y2="416"/><text class="mid" x="346" y="433">30%</text><line class="grid" x1="424" x2="424" y1="86" y2="416"/><text class="mid" x="424" y="433">40%</text><line class="grid" x1="502" x2="502" y1="86" y2="416"/><text class="mid" x="502" y="433">50%</text><text class="name" x="0" y="114">Kenya</text><text x="0" y="133">2015/16</text><rect x="112" y="98" width="312.78000000000003" height="21" fill="var(--rust)"/><text class="val" x="432.78000000000003" y="114">40.1%</text><rect x="112" y="122" width="229.32" height="21" fill="var(--gray)"/><text class="val" x="349.32" y="138">29.4%</text><text class="name" x="0" y="180">Rwanda</text><text x="0" y="199">2023/24</text><rect x="112" y="164" width="246.48000000000002" height="21" fill="var(--rust)"/><text class="val" x="366.48" y="180">31.6%</text><rect x="112" y="188" width="130.26" height="21" fill="var(--gray)"/><text class="val" x="250.26" y="204">16.7%</text><text class="name" x="0" y="246">Tanzania</text><text x="0" y="265">2017/18</text><rect x="112" y="230" width="244.14" height="21" fill="var(--rust)"/><text class="val" x="364.14" y="246">31.3%</text><rect x="112" y="254" width="123.24000000000001" height="21" fill="var(--gray)"/><text class="val" x="243.24" y="270">15.8%</text><text class="name" x="0" y="312">Ethiopia</text><text x="0" y="331">2015/16</text><rect x="112" y="296" width="199.68" height="21" fill="var(--rust)"/><text class="val" x="319.68" y="312">25.6%</text><rect x="112" y="320" width="115.44" height="21" fill="var(--gray)"/><text class="val" x="235.44" y="336">14.8%</text><text class="name" x="0" y="378">Uganda</text><text x="0" y="397">2019/20</text><rect x="112" y="362" width="182.51999999999998" height="21" fill="var(--rust)"/><text class="val" x="302.52" y="378">23.4%</text><rect x="112" y="386" width="91.25999999999999" height="21" fill="var(--gray)"/><text class="val" x="211.26" y="402">11.7%</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 482" width="560" height="482" role="img" aria-labelledby="t d">
+<title id="t">Fertilizer use per hectare in East Africa compared with other regions</title>
+<desc id="d">Kenya: 46 kg/ha; Ethiopia: 42 kg/ha; Rwanda: 30 kg/ha; Tanzania: 17 kg/ha; Uganda: 2 kg/ha; East Asia &amp; Pacific: 305 kg/ha; South Asia: 203 kg/ha; World: 138 kg/ha; Sub-Saharan Africa: 19 kg/ha</desc>
+<style>
+  :root { --ink:#171714; --muted:#6b6a62; --line:#dbdad2; --rust:#a84420; --green:#3f6b2e; --indigo:#4a4fd1; --ochre:#9a6b00; --gray:#8a897f; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#ecebe4; --muted:#8f8e84; --line:#2d2d29; --rust:#e0764f; --green:#8fc06b; --indigo:#9ca2ff; --ochre:#d9b24c; --gray:#9c9b90; }
+  }
+  text { font-family: "DM Mono", ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; fill: var(--muted); }
+  .title { font-family: Newsreader, Georgia, serif; font-size: 22px; letter-spacing: -.02em; fill: var(--ink); }
+  .name { font-family: Newsreader, Georgia, serif; font-size: 18px; fill: var(--ink); }
+  .val { fill: var(--ink); }
+  .end { text-anchor: end; }
+  .mid { text-anchor: middle; }
+  .grid { stroke: var(--line); stroke-width: 1; }
+  .axis { stroke: var(--ink); stroke-width: 1; }
+</style>
+<text class="title" x="0" y="26">East Africa uses far less fertilizer than Asia</text><text x="0" y="50">Kg of fertilizer per hectare of arable land, 2021–23 average</text><line class="grid" x1="172" x2="172" y1="86" y2="456"/><text class="mid" x="172" y="474">0</text><line class="grid" x1="277" x2="277" y1="86" y2="456"/><text class="mid" x="277" y="474">100</text><line class="grid" x1="382" x2="382" y1="86" y2="456"/><text class="mid" x="382" y="474">200</text><line class="grid" x1="487" x2="487" y1="86" y2="456"/><text class="mid" x="487" y="474">300</text><text class="name" x="0" y="112">Kenya</text><rect x="172" y="95" width="48.119272700122714" height="22" fill="var(--rust)"/><text class="val" x="228.1192727001227" y="112">46</text><text class="name" x="0" y="148">Ethiopia</text><rect x="172" y="131" width="43.71624726556563" height="22" fill="var(--rust)"/><text class="val" x="223.71624726556564" y="148">42</text><text class="name" x="0" y="184">Rwanda</text><rect x="172" y="167" width="31.312445826473212" height="22" fill="var(--rust)"/><text class="val" x="211.3124458264732" y="184">30</text><text class="name" x="0" y="220">Tanzania</text><rect x="172" y="203" width="17.477432500418043" height="22" fill="var(--rust)"/><text class="val" x="197.47743250041805" y="220">17</text><text class="name" x="0" y="256">Uganda</text><rect x="172" y="239" width="2.313930926991586" height="22" fill="var(--rust)"/><text class="val" x="182.3139309269916" y="256">2</text><text x="0" y="294">For comparison</text><text class="name" x="0" y="328">East Asia &amp; Pacific</text><rect x="172" y="311" width="320.4929248833949" height="22" fill="var(--gray)"/><text class="val" x="500.4929248833949" y="328">305</text><text class="name" x="0" y="364">South Asia</text><rect x="172" y="347" width="212.93353268247796" height="22" fill="var(--gray)"/><text class="val" x="392.93353268247796" y="364">203</text><text class="name" x="0" y="400">World</text><rect x="172" y="383" width="144.87869737322626" height="22" fill="var(--gray)"/><text class="val" x="324.87869737322626" y="400">138</text><text class="name" x="0" y="436">Sub-Saharan Africa</text><rect x="172" y="419" width="20.123805901022774" height="22" fill="var(--gray)"/><text class="val" x="200.12380590102276" y="436">19</text>
+</svg>
