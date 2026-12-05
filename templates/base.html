@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{pageTitle}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="canonical" href="{{canonical}}">
+  <meta property="og:type" content="{{ogType}}">
+  <meta property="og:title" content="{{pageTitle}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta name="twitter:card" content="summary">
+  <link rel="alternate" type="application/rss+xml" title="{{siteTitle}}" href="{{root}}rss.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap">
+  <link rel="stylesheet" href="{{root}}styles.css">
+</head>
+<body class="{{bodyClass}}" data-topic="{{topic}}">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="site-header wrap">
+    <a class="wordmark" href="{{home}}">{{siteTitle}}</a>
+    <nav aria-label="Primary">{{nav}}</nav>
+  </header>
+
+  <main id="main">
+{{content}}
+  </main>
+
+  <footer class="wrap">
+    <span>© {{year}} {{siteTitle}}</span>
+    <span class="footer-links"><a href="{{root}}rss.xml">RSS</a><a href="mailto:{{email}}">Say hello →</a></span>
+  </footer>
+</body>
+</html>

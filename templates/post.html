@@ -1,0 +1,17 @@
+    <article class="article" data-topic="{{topicKey}}">
+      <header class="article-header">
+        <a class="eyebrow" href="{{home}}">← {{siteTitle}}</a>
+        <a class="topic-chip" href="{{root}}{{topicKey}}/">{{topicName}}</a>
+        <h1>{{title}}</h1>
+        <p class="dek">{{dek}}</p>
+        <p class="meta"><time datetime="{{date}}">{{dateLong}}</time> · {{minutes}} min read{{draftFlag}}</p>
+        <div class="banner">{{banner}}</div>
+      </header>
+
+      <div class="prose">
+{{body}}
+      </div>
+
+      <nav class="post-nav" aria-label="More writing">{{postNav}}</nav>
+{{more}}
+    </article>

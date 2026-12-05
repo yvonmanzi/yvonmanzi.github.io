@@ -1,0 +1,21 @@
+{
+  "title": "Yvon Manzi",
+  "url": "https://yvonmanzi.github.io",
+  "description": "Notes on agriculture, AI, and making ordinary work in East Africa more productive.",
+  "email": "hello@yvonmanzi.github.io",
+  "location": "Kigali · East Africa",
+  "hero": {
+    "title": "Notes on food and intelligence.",
+    "lede": "Working notes from Kigali on agriculture, on AI, and on how ordinary work in East Africa could become far more productive."
+  },
+  "topics": {
+    "agriculture": {
+      "name": "Agriculture",
+      "blurb": "Farms, factories, yield gaps, and the long project of raising rural incomes."
+    },
+    "ai": {
+      "name": "AI",
+      "blurb": "What machine intelligence can and can’t do, and what to build with it."
+    }
+  }
+}
